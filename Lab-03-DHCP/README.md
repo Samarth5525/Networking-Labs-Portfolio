@@ -4,7 +4,6 @@
 To configure Dynamic Host Configuration Protocol (DHCP) in Cisco Packet Tracer and automatically assign IP addresses to client PCs.
 
 ## Network Topology
-- 1 Router
 - 1 Switch
 - 1 Server
 - 3 PCs
